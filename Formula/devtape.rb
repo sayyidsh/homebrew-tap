@@ -5,19 +5,19 @@ class Devtape < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sayyidsh/devtape/releases/download/v0.7.0/devtape-aarch64-apple-darwin.tar.gz"
-      sha256 "901f052bec1dbae97036eedeecdb74249a495dc156b0ce8b58529acbb4d91479"
+      url "https://github.com/sayyidsh/devtape/releases/download/v0.7.1/devtape-aarch64-apple-darwin.tar.gz"
+      sha256 "b9e21fd9d33b234567181457cf183e398f057767ecdf87ecd9793f04c7b01e66"
     end
     on_intel do
-      url "https://github.com/sayyidsh/devtape/releases/download/v0.7.0/devtape-x86_64-apple-darwin.tar.gz"
-      sha256 "6db5aef1a0137cdc5ab68ff33e3491872b86073864045228cf15bce525597eb4"
+      url "https://github.com/sayyidsh/devtape/releases/download/v0.7.1/devtape-x86_64-apple-darwin.tar.gz"
+      sha256 "e87ed7b251de53d6928f278bbe1c0d0bfda834037befacac17199edbafe9d505"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sayyidsh/devtape/releases/download/v0.7.0/devtape-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bf406930939fee25f82c0c9b94c9e42262d8d5a3a6f7f574d40e49f563cf0f88"
+      url "https://github.com/sayyidsh/devtape/releases/download/v0.7.1/devtape-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7680b3f9de9587501944ae885d1be5e7ba2768d107aa7cfa2152d1bde387edad"
     end
   end
 
